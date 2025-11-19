@@ -1,0 +1,431 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+}
+body::-webkit-scrollbar {
+    width: 0;
+}
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    /* padding: 0 15px; */
+}
+.nav {
+    max-width: 100%;
+    background-color: #0e2426;
+}
+
+.nav nav {
+    display: flex;
+    width: 1200px;
+    justify-content: center;
+    align-items: center;
+    padding: 0.7rem 0;
+    margin: 0 auto;
+}
+
+.nav nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    font-weight: 900;
+}
+
+.nav nav ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 100%;
+    letter-spacing: 3px;
+}
+
+.nav nav ul li a {
+    color: #ecf0f1;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.donate-orange {
+    color: #f57900 !important;
+}
+
+.header {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    background-image: url("https://www.gimp.org/images/frontpage/headers/cotton.jpg");
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* filter: grayscale(50%); */
+}
+.header::after{
+    content: '';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.507);
+    /* transform: translate(-50%, -50%); */
+    z-index: 1;
+    
+}
+.header>img{
+
+    z-index: 10;
+}
+.header a {
+    font-size: 10rem;
+    font-weight: 900;
+    z-index: 10;
+    color: white;
+    text-decoration: none;
+    /* font: 100%  "Open Sans", sans-serif;; */
+    /* height: 50px; */
+    
+}
+.content{
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    /* gap: 1rem; */
+    color: white;
+    flex-direction: column;
+}
+.content>:nth-child(1){
+    font-size: 3rem;
+}
+.content>:nth-child(2){
+    font-size: 2rem;
+}
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.links .download {
+    background-color: #e74c3c;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+    font-weight: 800    ;
+}
+.links .notes {
+    background-color: #2c3e50;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+}
+.bottom-header{
+    display: flex;
+    align-items: center;
+
+    justify-content: space-evenly;
+    padding: 2rem 2rem;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    /* gap: 1rem; */
+    line-height: 2.5rem;
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.438);
+}
+.box{
+    /* background-color: red; */
+    height: 500px;
+    width: 610px;
+    padding: 1.5rem;
+}
+.left h3{
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: rgba(0, 0, 0, 0.616);
+}
+.left a{
+    color: #497bad;
+    text-decoration: none;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+.right>:first-child{
+    font-size: 1.7rem;
+    /* font-weight: 700; */
+    color: #497bad;
+}
+.right a{
+    color: #497bad;
+}
+a{
+    text-decoration: none;
+}
+.right>:last-child{
+    color: #497bad;
+    align-self: flex-end;
+}
+.link{
+    font-size: 1.2rem;
+}
+.right p{
+    color: rgba(0, 0, 0, 0.438);
+    text-decoration: dotted;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.middle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.middle .img{
+    height: 20rem;
+    width: 100%;
+    border: 1px solid #ecf0f149;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    
+}
+.middle .img1{
+    background-image: url("https://www.gimp.org/images/frontpage/dot.jpg");
+}
+.middle .img2{
+    background-image: url("	https://www.gimp.org/images/frontpage/2010-01-dragon-revoy.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.middle .img3{
+    background-image: url("https://www.gimp.org/images/frontpage/gwi_5.jpg");
+}
+
+.middle .img h3{
+    font-size: 1.5rem;
+    color: white;
+    border-bottom: 1px solid #aaa;
+    width: max-content;
+    /* font-weight: 700; */
+    padding: 0.5rem;
+}
+.middle .img p{
+    color: white;
+    padding: 1rem;
+    font-size: 1.2rem;
+}
+.middle .info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    /* padding: 0 4rem; */
+    position: relative;
+    right: 200px;
+}
+.img2 .info{
+    left: 200px;
+}
+.img4{
+    background-image: linear-gradient(white, white) !important;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    /* filter: blur(2px); */
+}
+.img4 h3{
+    font-size: 1.5rem;
+    color: #aaa !important;
+    border-bottom: 1px solid #aaa !important;
+    width: max-content;
+    /* font-weight: 700; */
+    padding: 0.5rem;
+}
+.img4 .info{
+    opacity: 1;
+    background-color: white;
+    padding: 2rem 4rem;
+    /* filter: blur(0px); */
+    /* left: 400px; */
+}
+.img4 p{
+    color: #777 !important;
+    padding: 1rem;
+    font-size: 1.2rem;
+}
+.middle1 {
+    /* height: 400px; */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.middle1 .info{
+    width: 650px;
+}
+.middle1 .info h3{
+    font-size: 1.5rem;
+    color: #aaa;
+    border-bottom: 1px solid #aaa;
+    width: max-content;
+    /* font-weight: 700; */
+    padding: 0.5rem;
+}
+.middle1 .info p{
+    color: #777;
+    padding: 1rem;
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+    text-align: left;
+}
+.middle1 a{
+    color: #497bad;
+    text-decoration: none;
+}
+.item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: column; */
+    gap: 15rem;
+    text-align: center;
+}
+.items {
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20rem;
+    text-align: center;
+}
+.item img{
+    width: 200px;
+    height: 200px;
+}
+.item a{
+    color: #497bad;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+.item .it{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.middle2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 1px; */
+}
+.middle2 .info{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+.middle2 .info span{
+    text-align: left;
+    color: #777;
+    /* padding: 1rem; */
+    letter-spacing: 1px;
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+    text-align: left;
+}
+.middle2 .info img{
+    width: 25rem;
+}
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 3rem 10rem;
+    gap: 2.5rem;
+}
+.about p{
+    color: #777;
+    font-size: 0.95rem;
+}
+.about a{
+    color: #497bad;
+}
+.about span{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+}
+footer{
+    background-color: #0e2426;
+    padding: 3rem 0;
+    width: 100%;
+
+}
+footer .first{
+    display: grid;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    width: 56rem;
+    margin: auto;
+}
+footer .first li{
+    list-style: none;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    /* padding: auto; */
+    width: 18rem;
+}
+footer .first li a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    color: white;
+    font-size: 1.2rem;
+}
+footer .first li img{
+    width: 1.28571429em;
+}
+.invert{
+    filter: invert(1);
+}
